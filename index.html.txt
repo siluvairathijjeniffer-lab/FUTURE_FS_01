@@ -1,32 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>J.Jeniffer Siluvai Rathi Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Welcome to My Portfolio</h1>
     <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+        <h2>Portfolio</h2>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </nav>
-  </header>
-  <section id="about">
-    <h2>About Me</h2>
-    <p>Short introduction about yourself.</p>
-  </section>
-  <section id="projects">
-    <h2>Projects</h2>
-    <p>Showcase your work here.</p>
-  </section>
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: siluvairathijjeniffer@gmail.com</p>
-  </section>
-  <script src="script.js"></script>
+
+    <section id="about" class="animated-section">
+        <h1>Hello, I'm J.Jeniffer Siluvai Rathi</h1>
+        <p>Final Year Electronics and Communication Student | Java, Python, Digital Electronics, CSS </p>
+        <img src="jeni.JPEG" alt="Profile Picture" class="profile-pic">
+    </section>
+
+    <section id="projects" class="animated-section">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <img src="device.jpg" alt="Device Project">
+            <h3>Fruit Ripening Detection System Using Deep Learning</h3>
+            <p>Created a smartphone system using MobileNetV3 and TensorFlow Lite to identify fruit ripeness stages, detect diseases and ti,e prediction</p>
+        </div>
+        <div class="project-card">
+            <img src="portfolio.jpg" alt="Portfolio Project">
+            <h3>Personal Portfolio Website</h3>
+            <p>Showcasing web & Java projects.</p>
+        </div>
+    </section>
+
+    <section id="resume" class="animated-section">
+        <h2>Resume</h2>
+        <a href="Jeniffer_CV_Resume.pdf" download class="btn">Download Resume</a>
+    </section>
+
+    <section id="contact" class="animated-section">
+        <h2>Contact Me</h2>
+        <form method="POST" action="/contact">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p>Email:siluvairathijjeniffer@gmail.com</p>
+        <p>Contact Number:9788444231</p>
+        <p>LinkedIn:https://www.linkedin.com/in/j-jeniffer-siluvai-rathi-237784344</p>
+    </section>
 </body>
 </html>

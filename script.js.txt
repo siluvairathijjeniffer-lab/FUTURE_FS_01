@@ -1,0 +1,41 @@
+// app.js
+const express = require('express');
+const bodyParser = require('body-parser');
+const nodemailer = require('nodemailer');
+const cors = require('cors');
+const app = express();
+
+app.use(cors());
+app.use(bodyParser.urlencoded({ extended: true }));
+app.use(bodyParser.json());
+
+app.post('/contact', async (req, res) => {
+    const { name, email, message } = req.body;
+
+    // Configure a test SMTP transporter (use real credentials for production)
+    const transporter = nodemailer.createTransport({
+        service: 'gmail',
+        auth: {
+            user: 'siluvairathijjeniffer@gmail.com',
+            pass: '11j05e20n04i'
+        }
+    });
+
+    const mailOptions = {
+        from: email,
+        to: 'siluvairathijjeniffer@gmail.com',
+        subject: Contact Form Submission from ${name},
+        text: message
+    };
+
+    try {
+        await transporter.sendMail(mailOptions);
+        res.status(200).send({ message: 'Message sent successfully!' });
+    } catch (error) {
+        res.status(500).send({ message: 'Failed to send message.' });
+    }
+});
+
+app.listen(3000, () => {
+    console.log('Server started on http://localhost:3000');
+});
